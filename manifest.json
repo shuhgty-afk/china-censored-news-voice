@@ -1,0 +1,292 @@
+[
+ {
+  "id": 1,
+  "title": "CDT’s “404 Deleted Content Archive” Summary for October 2026",
+  "source": "China Digital Times",
+  "date": "2026-12-12",
+  "status": "已删除",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "CDT汇总2026年10月新增入404删除档案的53篇文章，主要来自微信，议题包括灵活就业人员社保与大数据追缴、环保志愿者张文彬跨省被拘、劳工倡导者冯睿被拘、华为尊界V800刹车安全、大学生举报同学用VPN等；",
+    "audio": "audio/c1516f36088e.mp3",
+    "hash": "c1516f36088e"
+   },
+   {
+    "i": 1,
+    "text": "档案当时共2746条。",
+    "audio": "audio/4dd8590387bd.mp3",
+    "hash": "4dd8590387bd"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "title": "China’s National Security Law censors appear to target vital Hong Kong website",
+  "source": "Index on Censorship",
+  "date": "2026-09-17",
+  "status": "待核实",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "香港自由委员会基金会（CFHK）网站疑似被部分香港网络服务商封锁，保安局不确认也不否认，多家运营商未回应；",
+    "audio": "audio/78e187e0b953.mp3",
+    "hash": "78e187e0b953"
+   },
+   {
+    "i": 1,
+    "text": "文章称国安法实施后香港至少10个网站被封，包括8964博物馆线上站。",
+    "audio": "audio/99a4d0d7fcba.mp3",
+    "hash": "99a4d0d7fcba"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "title": "China media giant Tencent gags anti-censorship website FreeWeChat",
+  "source": "Index on Censorship",
+  "date": "2025-12-08",
+  "status": "境外正常访问",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "腾讯经新加坡Group-IB向美国主机商Vultr投诉，要求停掉存档微信被删帖的FreeWeChat；",
+    "audio": "audio/49906873235b.mp3",
+    "hash": "49906873235b"
+   },
+   {
+    "i": 1,
+    "text": "Vultr于2025-11-28发出30天终止通知，FreeWeChat已迁往第二家主机商暂时存活。",
+    "audio": "audio/684966a878af.mp3",
+    "hash": "684966a878af"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "title": "Tencent enlisting American cloud hosting providers to enforce censorship",
+  "source": "GreatFire.org",
+  "date": "2025-12",
+  "status": "境外正常访问",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "GreatFire自述FreeWeChat自2015年监测含敏感词的微信帖，存档逾4500万帖、其中逾70万帖后被微信审查；",
+    "audio": "audio/4b3172bc3e01.mp3",
+    "hash": "4b3172bc3e01"
+   },
+   {
+    "i": 1,
+    "text": "腾讯经中间方施压Vultr，Vultr于2025-11-28关闭其账户，将中国审查延伸至境外。",
+    "audio": "audio/a8cb653f2f55.mp3",
+    "hash": "a8cb653f2f55"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "title": "The Tiananmen Square massacre must not be forgotten",
+  "source": "Index on Censorship",
+  "date": "2026-06-05",
+  "status": "国内报道缺失",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "六四37周年之际，天安门母亲群体据报首次被禁止在万安公墓祭奠；中国境内纪念被严格禁止，境外纪念空间也受挤压，年轻一代对事件几乎无从知晓。",
+    "audio": "audio/ef442afa22a9.mp3",
+    "hash": "ef442afa22a9"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "title": "China is punishing online influencers for spreading doom and gloom",
+  "source": "Index on Censorship",
+  "date": "2025-12-31",
+  "status": "境外正常访问",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "网信办2025年9月清朗行动打击极化、恐慌、敌意与夸大负面情绪内容，胡晨风、张雪峰、蓝战非等网红被连环处置；",
+    "audio": "audio/e040ee4e9854.mp3",
+    "hash": "e040ee4e9854"
+   },
+   {
+    "i": 1,
+    "text": "审查从政治异见扩展到社会情绪塑造。",
+    "audio": "audio/3b836688d221.mp3",
+    "hash": "3b836688d221"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "title": "BBC banned in mainland China",
+  "source": "Index on Censorship",
+  "date": "2021-02-11",
+  "status": "大陆访问受限",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "中国国家广电总局以涉华报道违反真实公正要求为由，不再受理BBC世界新闻频道年度落地申请；",
+    "audio": "audio/a8c282f8758a.mp3",
+    "hash": "a8c282f8758a"
+   },
+   {
+    "i": 1,
+    "text": "香港电台随即停播BBC节目转播。此前BBC刚报道新疆营地性暴力指控。",
+    "audio": "audio/87fd8b0f019f.mp3",
+    "hash": "87fd8b0f019f"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "title": "撕開中國社會大騙局！BBC紀錄片遭全面封殺 中網翻牆湧YT",
+  "source": "自由時報電子報",
+  "date": "2026-12-16",
+  "status": "大陆访问受限",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "BBC中文2026-12-10推出调查纪录片《上岸：千万中国毕业生求职记揭开国企招聘骗局》，一周播放逾440万次；",
+    "audio": "audio/2d029865a87c.mp3",
+    "hash": "2d029865a87c"
+   },
+   {
+    "i": 1,
+    "text": "大陆B站、小红书、抖音难以看到，观后感与拆解视频被下架，云盘链接亦被屏蔽，网民翻墙到YouTube讨论。",
+    "audio": "audio/ea9d47fb53a0.mp3",
+    "hash": "ea9d47fb53a0"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "title": "NEW REPORT: Persistent Authoritarian Repression and Backsliding in Democracies Drive 15th Consecutive Year of Decline in Global Internet Freedom",
+  "source": "Freedom House",
+  "date": "2025-11-13",
+  "status": "境外正常访问",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "自由之家《2025年网络自由》报告称中国与缅甸同以9/100并列全球最差互联网自由环境，覆盖期为2024年6月至2025年5月；",
+    "audio": "audio/2b897c86a5f2.mp3",
+    "hash": "2b897c86a5f2"
+   },
+   {
+    "i": 1,
+    "text": "中国分项为接入障碍7/25、内容限制2/35、用户权利侵害0/40。",
+    "audio": "audio/da6a0a0a6ec8.mp3",
+    "hash": "da6a0a0a6ec8"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "title": "Hong Kong: End arbitrary censorship of Flow HK website",
+  "source": "ARTICLE 19",
+  "date": "2024-10-07",
+  "status": "大陆访问受限",
+  "sensitive": true,
+  "segments": [
+   {
+    "i": 0,
+    "text": "海外港人媒体Flow HK（《如水》）自2024-10-04起对多数香港IP不可访问；",
+    "audio": "audio/fafa723d7503.mp3",
+    "hash": "fafa723d7503"
+   },
+   {
+    "i": 1,
+    "text": "此前香港警方依据国安法第43条要求其海外主机商Automattic下架，Automattic拒绝后网站被封，被指为首例针对境外媒体网站的定向审查。",
+    "audio": "audio/6ca6bf540076.mp3",
+    "hash": "6ca6bf540076"
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "title": "DeepSeeking Truth",
+  "source": "China Media Project",
+  "date": "2025-02-10",
+  "status": "境外正常访问",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "中国传媒研究计划在本地、Hugging Face与中国服务器三种环境测试DeepSeek R1，发现其叙事控制不止删敏感词，而是以舆论引导方式选择性呈现事实、植入官方框架。",
+    "audio": "audio/ecc4b8120d25.mp3",
+    "hash": "ecc4b8120d25"
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "title": "Wrestling Back the Agenda",
+  "source": "China Media Project",
+  "date": "2020-02-05",
+  "status": "国内报道缺失",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "2020年2月疫情初期流传的媒体通知要求报道以权威部门为准、严禁独立采访与使用自媒体信源、不得评论经济影响，显示宣传部门试图夺回信息源头与议程控制。",
+    "audio": "audio/a8dfaf30c862.mp3",
+    "hash": "a8dfaf30c862"
+   }
+  ]
+ },
+ {
+  "id": 13,
+  "title": "Beijing targeted friends of US-based reporter amid campaign against Radio Free Asia, documents reveal",
+  "source": "ICIJ（国际调查记者同盟）",
+  "date": "2025-05-27",
+  "status": "境外正常访问",
+  "sensitive": true,
+  "segments": [
+   {
+    "i": 0,
+    "text": "泄漏的新疆特克斯县公安文件显示，当局系统监控自由亚洲电台维吾尔语记者Shohret Hoshur的42名联系人并施压其亲友；",
+    "audio": "audio/f36de36d3365.mp3",
+    "hash": "f36de36d3365"
+   },
+   {
+    "i": 1,
+    "text": "RFA七名维吾尔语记者的逾70名家属因其报道被监禁或骚扰。",
+    "audio": "audio/ffd9e2ebc3b9.mp3",
+    "hash": "ffd9e2ebc3b9"
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "title": "With 35 journalists killed worldwide in 2026, Reporters Without Borders warns of a misleading decline",
+  "source": "Le Monde（报道RSF年度汇总）",
+  "date": "2026-12-10",
+  "status": "待核实",
+  "sensitive": false,
+  "segments": [
+   {
+    "i": 0,
+    "text": "无国界记者2026年度汇总称全球474名记者被拘，其中中国116人（大陆109人、香港7人）为全球最多，25人被拘逾10年；",
+    "audio": "audio/ad3e176596b6.mp3",
+    "hash": "ad3e176596b6"
+   },
+   {
+    "i": 1,
+    "text": "统计期为2025-12-01至2026-12-01。",
+    "audio": "audio/4a61aa77f8ba.mp3",
+    "hash": "4a61aa77f8ba"
+   }
+  ]
+ }
+]
